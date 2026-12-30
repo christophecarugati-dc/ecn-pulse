@@ -1,19 +1,79 @@
 {
-  "generated_at": "2026-12-29T13:04:39+00:00",
-  "total_items": 111,
-  "total_errors": 21,
+  "generated_at": "2026-12-30T12:23:22+00:00",
+  "total_items": 81,
+  "total_errors": 24,
   "items": [
     {
-      "authority_code": "HR",
-      "authority_name": "Croatian Competition Agency (AZTN)",
-      "country": "HR",
-      "title": "AZTN pokrenuo postupak protiv trgovačkog društva SPAR Hrvatska d.o.o., Zagreb",
-      "url": "https://www.aztn.hr/aztn-pokrenuo-postupak-protiv-trgovackog-drustva-spar-hrvatska-d-o-o-zagreb/",
-      "date": "2026-12-29",
-      "snippet": "Agencija za zaštitu tržišnog natjecanja (dalje u tekstu: AZTN) pokrenula je upravni postupak protiv trgovačkog društva SPAR Hrvatska d.o.o., Zagreb (dalje u tekstu: SPAR ili kupac), radi utvrđivanja je li taj kupac iskoristio značajnu pregovaračku snagu nametanjem nepoštenih trgovačkih praksi svojim dobavljačima. AZTN je navedeni postupak pokrenuo po službenoj dužnosti, budući da je u postupku [&#8230;] Objava AZTN pokrenuo postupak protiv trgovačkog društva SPAR Hrvatska d.o.o., Zagreb pojavila se prvi puta na AZTN .",
+      "authority_code": "LT",
+      "authority_name": "Konkurencijos taryba",
+      "country": "LT",
+      "title": "ATNAUJINTA KONKURENCIJOS TARYBOS KOLEKTYVINĖ SUTARTIS",
+      "url": "https://kt.gov.lt/lt/naujienos/atnaujinta-konkurencijos-tarybos-kolektyvine-sutartis",
+      "date": "2026-12-30",
+      "snippet": "Konkurencijos tarybos administracija ir darbuotojų profesinė sąjunga peržiūrėjo ir atnaujino kolektyvinę sutartį, kad jos nuostatos būtų visiškai suderintos su Europos Sąjungos (ES) atlygio direktyvos reikalavimais.",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:57:47+00:00"
+      "source_fetched_at": "2026-12-30T12:15:39+00:00"
+    },
+    {
+      "authority_code": "ES",
+      "authority_name": "Comisión Nacional de los Mercados y la Competencia (CNMC)",
+      "country": "ES",
+      "title": "Resolución del Consejo",
+      "url": "https://www.cnmc.es/node/423995",
+      "date": "2026-12-30",
+      "snippet": "Resolución del Consejo api etiquetas Sucesos que implican una resolución por parte del Consejo Sucesos que permiten adjuntar documentos genéricos Sucesos en los que hay que controlar los Acuses de Recibo -notificaciones- Resoluciones Sucesos que si se publican en la web se considerarán acuerdo o decisión Sucesos de Resolución y Acuerdo del Consejo para informes en la Web Sucesos que contengan voto particular Expediente INTERCAMBIO DE INFORMACIÓN CON LOS GESTORES DE LA RED DE DISTRIBUCIÓN RELATIVA A PERMISOS OTORGADOS Ficheros S_20270115_10_7011363.pdf S_20270115_10_7011362.pdf Metadatos Asunto",
+      "category": "other",
+      "language": "en",
+      "source_fetched_at": "2026-12-30T12:23:12+00:00"
+    },
+    {
+      "authority_code": "ES",
+      "authority_name": "Comisión Nacional de los Mercados y la Competencia (CNMC)",
+      "country": "ES",
+      "title": "Resolución del Consejo",
+      "url": "https://www.cnmc.es/node/423949",
+      "date": "2026-12-30",
+      "snippet": "Resolución del Consejo api etiquetas Sucesos que implican una resolución por parte del Consejo Sucesos que implican una resolución de cualquier tipo Sucesos que permiten meter Anexos Sucesos en los que hay que controlar los Acuses de Recibo -notificaciones- Resoluciones Sucesos con plazo de 3 días para solicitar aclaración desde Acuse recibo Sucesos que permiten meter un Resumen para la Web Sucesos que deben publicarse Sucesos que si se publican en la web se considerarán acuerdo o decisión Sucesos de Resolución y Acuerdo del Consejo para informes en la Web Sucesos que contengan voto particular",
+      "category": "other",
+      "language": "en",
+      "source_fetched_at": "2026-12-30T12:23:12+00:00"
+    },
+    {
+      "authority_code": "ES",
+      "authority_name": "Comisión Nacional de los Mercados y la Competencia (CNMC)",
+      "country": "ES",
+      "title": "Informe sobre Liquidación",
+      "url": "https://www.cnmc.es/node/423948",
+      "date": "2026-12-30",
+      "snippet": "Informe sobre Liquidación api etiquetas Sucesos a los que se les puede introducir Informes Sucesos en los que hay que controlar los Acuses de Recibo -notificaciones- Sucesos que si se publican en la web se considerarán acuerdo o decisión Sucesos que son Informes de Liquidaciones Expediente LIQUIDACIONES PROVISIONALES DE LA RETRIBUCION DE LAS INSTALACIONES DE PRODUCCION DE ENERGIAS RENOVABLES COGENERACION Y RESIDUOS. AÑO 2026 Ficheros S_20261230_5_7012596.pdf S_20261230_5_7012594.pdf Metadatos Periodo: LIQUIDACIÓN 10/2026 (6977257) fecha_suceso Vie, 11/12/2026 - 12:09",
+      "category": "other",
+      "language": "en",
+      "source_fetched_at": "2026-12-30T12:23:12+00:00"
+    },
+    {
+      "authority_code": "ES",
+      "authority_name": "Comisión Nacional de los Mercados y la Competencia (CNMC)",
+      "country": "ES",
+      "title": "Informe del Consejo",
+      "url": "https://www.cnmc.es/node/423861",
+      "date": "2026-12-30",
+      "snippet": "Informe del Consejo api etiquetas Sucesos que permiten adjuntar documentos genéricos Sucesos en los que hay que controlar los Acuses de Recibo -notificaciones- Sucesos que son Informes del Consejo Sucesos que si se publican en la web se considerarán acuerdo o decisión Sucesos que contengan voto particular Expediente INFORME BIENAL CUOTA OBRA EUROPEA 2024-2025 Ficheros S_20261217_11_6998671.pdf Metadatos Ámbito Web: Audiovisual (924814) Asunto para la web: Informe de seguimiento del cumplimiento de las obligaciones de cuota europea de servicios lineales y de servicios de catálogo (2024-2025). (",
+      "category": "other",
+      "language": "en",
+      "source_fetched_at": "2026-12-30T12:23:12+00:00"
+    },
+    {
+      "authority_code": "ES",
+      "authority_name": "Comisión Nacional de los Mercados y la Competencia (CNMC)",
+      "country": "ES",
+      "title": "Resolución del Consejo",
+      "url": "https://www.cnmc.es/node/423947",
+      "date": "2026-12-30",
+      "snippet": "Resolución del Consejo api etiquetas Sucesos que implican una resolución por parte del Consejo Sucesos que implican una resolución de cualquier tipo Sucesos que permiten meter Anexos Sucesos en los que hay que controlar los Acuses de Recibo -notificaciones- Resoluciones Sucesos con plazo de 3 días para solicitar aclaración desde Acuse recibo Sucesos que permiten meter un Resumen para la Web Sucesos que deben publicarse Sucesos que si se publican en la web se considerarán acuerdo o decisión Sucesos de Resolución y Acuerdo del Consejo para informes en la Web Sucesos que contengan voto particular",
+      "category": "other",
+      "language": "en",
+      "source_fetched_at": "2026-12-30T12:23:12+00:00"
     },
     {
       "authority_code": "LT",
@@ -25,7 +85,7 @@
       "snippet": "Po Konkurencijos tarybos pastabų elektroninę prekyvietę pigu.lt valdanti bendrovė „Pigu“ patikslino pardavėjams taikomas sutarties sąlygas. Jose aiškiau apibrėžė, kaip nustatomos didžiausios leistinos prekių kainos, kokią įtaką prekių matomumui turi...",
       "category": "digital",
       "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:16+00:00"
+      "source_fetched_at": "2026-12-30T12:15:39+00:00"
     },
     {
       "authority_code": "PT",
@@ -37,7 +97,7 @@
       "snippet": "Comunicado 18/202629 de dezembro de 2026",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:49+00:00"
+      "source_fetched_at": "2026-12-30T12:16:13+00:00"
     },
     {
       "authority_code": "ES",
@@ -49,7 +109,7 @@
       "snippet": "Informe del Consejo api etiquetas Sucesos que permiten adjuntar documentos genéricos Sucesos en los que hay que controlar los Acuses de Recibo -notificaciones- Sucesos que son Informes del Consejo Sucesos que si se publican en la web se considerarán acuerdo o decisión Sucesos que contengan voto particular Expediente INFORME ANUAL FOE DEL EJERCICIO 2024 Ficheros S_20261217_11_7000519.pdf Metadatos Ámbito Web: Audiovisual (924814) Asunto para la web: Informe sobre el cumplimiento en el ejercicio 2024 de la obligación de financiación anticipada de la producción europea. (6974744) fecha_suceso Jue",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T13:04:29+00:00"
+      "source_fetched_at": "2026-12-30T12:23:12+00:00"
     },
     {
       "authority_code": "ES",
@@ -61,7 +121,7 @@
       "snippet": "Resolución del Consejo api etiquetas Sucesos que implican una resolución por parte del Consejo Sucesos que implican una resolución de cualquier tipo Sucesos que permiten adjuntar documentos genéricos Sucesos que permiten meter Anexos Sucesos en los que hay que controlar los Acuses de Recibo -notificaciones- Resoluciones Sucesos con plazo de 3 días para solicitar aclaración desde Acuse recibo Sucesos que permiten meter un Resumen para la Web Sucesos que deben publicarse Sucesos que si se publican en la web se considerarán acuerdo o decisión Sucesos de Resolución y Acuerdo del Consejo para infor",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T13:04:29+00:00"
+      "source_fetched_at": "2026-12-30T12:23:12+00:00"
     },
     {
       "authority_code": "ES",
@@ -73,7 +133,7 @@
       "snippet": "Informe del Consejo api etiquetas Sucesos que permiten adjuntar documentos genéricos Sucesos en los que hay que controlar los Acuses de Recibo -notificaciones- Sucesos que son Informes del Consejo Sucesos que si se publican en la web se considerarán acuerdo o decisión Sucesos que contengan voto particular Expediente INFORME DE LA CNMC SOBRE LAS AYUDAS PUBLICAS EN ESPAÑA - 2026 Ficheros S_20270103_10_7008039.pdf Metadatos Ámbito Web: Promoción de Competencia (1380314) fecha_suceso Mié, 16/12/2026 - 19:23",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T13:04:29+00:00"
+      "source_fetched_at": "2026-12-30T12:23:12+00:00"
     },
     {
       "authority_code": "LT",
@@ -85,7 +145,7 @@
       "snippet": "Konkurencijos taryba, įgyvendindama ES reglamento dėl verslo klientams teikiamų internetinių tarpininkavimo paslaugų priežiūrą, 2026 m. atliko 16 Lietuvoje veikiančių interneto platformų planinius patikrinimus. Institucijos ekspertams pateikus...",
       "category": "digital",
       "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:16+00:00"
+      "source_fetched_at": "2026-12-30T12:15:39+00:00"
     },
     {
       "authority_code": "PT",
@@ -97,7 +157,7 @@
       "snippet": "Em 23 de dezembro de 2026,o Conselho de Administração da Autoridade da Concorrência, no uso da competência que lhe é conferida pela alínea d) do n.º 1 do artigo 19.º dos Estatutos, aprovados pelo Decreto-Lei n.º 125/2014, de 18 de agosto, delibera adotar uma decisão de não oposição à operação de concentração, nos termos da alínea b) do n.º 1 do artigo 50.º da Lei da Concorrência, uma vez que a mesma não é suscetível de criar entraves significativos à concorrência efetiva no mercado nacional ou numa parte substancial deste.",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:49+00:00"
+      "source_fetched_at": "2026-12-30T12:16:13+00:00"
     },
     {
       "authority_code": "ES",
@@ -109,7 +169,7 @@
       "snippet": "Recargando el futuro del transporte (II): las empresas de recarga eléctrica rrodriguez Enlaces Recargando el futuro del transporte (II): las empresas de recarga eléctrica Ambito Promoción de Competencia",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T13:04:29+00:00"
+      "source_fetched_at": "2026-12-30T12:23:12+00:00"
     },
     {
       "authority_code": "ES",
@@ -121,67 +181,7 @@
       "snippet": "Acuerdo del Secretario del Consejo por delegación api etiquetas Sucesos que permiten adjuntar documentos genéricos Sucesos en los que hay que controlar los Acuses de Recibo -notificaciones- Sucesos con plazo según metadato para alegaciones desde Acuse recibo Sucesos que podrían ser Acuerdos del Consejo Sucesos que si se publican en la web se considerarán acuerdo o decisión Sucesos de Resolución y Acuerdo del Consejo para informes en la Web Sucesos de Acuerdos del Secretario del Consejo por delegación Sucesos de Acuerdo del Secretario del Consejo por delegación Expediente EIFFAGE / SURIS fecha_",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T13:04:29+00:00"
-    },
-    {
-      "authority_code": "ES",
-      "authority_name": "Comisión Nacional de los Mercados y la Competencia (CNMC)",
-      "country": "ES",
-      "title": "Acuerdo del Secretario del Consejo por delegación",
-      "url": "https://www.cnmc.es/node/423980",
-      "date": "2026-12-28",
-      "snippet": "Acuerdo del Secretario del Consejo por delegación api etiquetas Sucesos que permiten adjuntar documentos genéricos Sucesos en los que hay que controlar los Acuses de Recibo -notificaciones- Sucesos con plazo según metadato para alegaciones desde Acuse recibo Sucesos que podrían ser Acuerdos del Consejo Sucesos que si se publican en la web se considerarán acuerdo o decisión Sucesos de Resolución y Acuerdo del Consejo para informes en la Web Sucesos de Acuerdos del Secretario del Consejo por delegación Sucesos de Acuerdo del Secretario del Consejo por delegación Expediente MEDITERRÁNEA 84 / RBE ",
-      "category": "other",
-      "language": "en",
-      "source_fetched_at": "2026-12-29T13:04:29+00:00"
-    },
-    {
-      "authority_code": "ES",
-      "authority_name": "Comisión Nacional de los Mercados y la Competencia (CNMC)",
-      "country": "ES",
-      "title": "Resolución del Consejo - Autorización en 1ª fase",
-      "url": "https://www.cnmc.es/node/423961",
-      "date": "2026-12-28",
-      "snippet": "Resolución del Consejo - Autorización en 1ª fase api etiquetas Sucesos que implican una resolución por parte del Consejo Sucesos que implican una resolución de cualquier tipo Sucesos que sólo puede introducir el Consejo Sucesos que permiten adjuntar documentos genéricos Sucesos en los que hay que controlar los Acuses de Recibo -notificaciones- Resoluciones Resoluciones de 1ª fase Sucesos con plazo de 3 días para solicitar aclaración desde Acuse recibo Sucesos con plazo de 5 días para solicitar confidencialidad desde Acuse recibo Sucesos que permiten meter un Resumen para la Web Sucesos que deb",
-      "category": "other",
-      "language": "en",
-      "source_fetched_at": "2026-12-29T13:04:29+00:00"
-    },
-    {
-      "authority_code": "ES",
-      "authority_name": "Comisión Nacional de los Mercados y la Competencia (CNMC)",
-      "country": "ES",
-      "title": "Entrada de la notificación",
-      "url": "https://www.cnmc.es/node/423973",
-      "date": "2026-12-24",
-      "snippet": "Entrada de la notificación api etiquetas Entrada de la notificación Sucesos que permiten adjuntar documentos aportados por empresa Sucesos que permiten meter Anexos Sucesos en los que hay que controlar los Acuses de Recibo -notificaciones- Sucesos que si se publican en la web se considerarán acuerdo o decisión Expediente EIFFAGE / SURIS fecha_suceso Lun, 21/12/2026 - 19:45",
-      "category": "other",
-      "language": "en",
-      "source_fetched_at": "2026-12-29T13:04:29+00:00"
-    },
-    {
-      "authority_code": "ES",
-      "authority_name": "Comisión Nacional de los Mercados y la Competencia (CNMC)",
-      "country": "ES",
-      "title": "Entrada de la notificación",
-      "url": "https://www.cnmc.es/node/423971",
-      "date": "2026-12-24",
-      "snippet": "Entrada de la notificación api etiquetas Entrada de la notificación Sucesos que permiten adjuntar documentos aportados por empresa Sucesos que permiten meter Anexos Sucesos en los que hay que controlar los Acuses de Recibo -notificaciones- Sucesos que si se publican en la web se considerarán acuerdo o decisión Expediente MEDITERRÁNEA 84 / RBE fecha_suceso Lun, 21/12/2026 - 18:39",
-      "category": "other",
-      "language": "en",
-      "source_fetched_at": "2026-12-29T13:04:29+00:00"
-    },
-    {
-      "authority_code": "ES",
-      "authority_name": "Comisión Nacional de los Mercados y la Competencia (CNMC)",
-      "country": "ES",
-      "title": "Prórroga (SPEZIAL OUTSOURCING, S.L)",
-      "url": "https://www.cnmc.es/node/423967",
-      "date": "2026-12-24",
-      "snippet": "Prórroga (SPEZIAL OUTSOURCING, S.L) api etiquetas Sucesos que permiten adjuntar documentos genéricos Sucesos que implican prórroga Sucesos marcan tipo Prorroga Sucesos que marcan fecha de formalización de cada contrato Todos los sucesos del ámbito de contratación Expediente PRÓRROGA CONTRATACIÓN DE LOS SERVICIOS DE CONDUCTORES DE VEHÍCULOS OFICIALES DE LA CNMC EN LA SEDE DE MADRID fecha_suceso Mié, 16/12/2026 - 09:09",
-      "category": "other",
-      "language": "en",
-      "source_fetched_at": "2026-12-29T13:04:29+00:00"
+      "source_fetched_at": "2026-12-30T12:23:12+00:00"
     },
     {
       "authority_code": "EU",
@@ -193,7 +193,7 @@
       "snippet": "The European Commission has approved, under EU State aid rules, a Czech support package for the construction and operation of two new nuclear units at the Dukovany site.",
       "category": "state_aid",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:56:57+00:00"
+      "source_fetched_at": "2026-12-30T12:09:08+00:00"
     },
     {
       "authority_code": "LT",
@@ -205,7 +205,7 @@
       "snippet": "Bendrovė „ATEA Baltic“ galės įsigyti 100 proc. įmonės „Smartprova“ akcijų ir perimti vienvaldę jos kontrolę. Tam leidimą davė Konkurencijos taryba.",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:16+00:00"
+      "source_fetched_at": "2026-12-30T12:15:39+00:00"
     },
     {
       "authority_code": "LT",
@@ -217,7 +217,7 @@
       "snippet": "Lietuvos vyriausiasis administracinis teismas (LVAT) paliko galioti Regionų administracinio teismo sprendimą, kuriuo buvo patvirtintos Konkurencijos tarybos tyrimo išvados, kad Lietuvos nekilnojamojo turto agentūrų asociacija (LNTAA) ir jos 39 narės...",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:16+00:00"
+      "source_fetched_at": "2026-12-30T12:15:39+00:00"
     },
     {
       "authority_code": "MT",
@@ -229,7 +229,7 @@
       "snippet": "User Guidelines – Consumer Credit Directive II (CCD II) **Click to Download** The proposed provisions transpose Directive (EU) 2023/2225 of...",
       "category": "policy",
       "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:34+00:00"
+      "source_fetched_at": "2026-12-30T12:15:54+00:00"
     },
     {
       "authority_code": "PT",
@@ -241,7 +241,7 @@
       "snippet": "",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:49+00:00"
+      "source_fetched_at": "2026-12-30T12:16:13+00:00"
     },
     {
       "authority_code": "PT",
@@ -253,7 +253,7 @@
       "snippet": "Comunicado 17/202622 de dezembro de 2026",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:49+00:00"
+      "source_fetched_at": "2026-12-30T12:16:13+00:00"
     },
     {
       "authority_code": "PT",
@@ -265,7 +265,7 @@
       "snippet": "",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:49+00:00"
+      "source_fetched_at": "2026-12-30T12:16:13+00:00"
     },
     {
       "authority_code": "EU",
@@ -277,7 +277,7 @@
       "snippet": "The European Commission has approved, under EU State aid rules, France's plans to compensate La Poste for its universal postal service obligation, its territorial presence mission and its press transport and distribution mission over the period 2026-2030.",
       "category": "state_aid",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:56:57+00:00"
+      "source_fetched_at": "2026-12-30T12:09:08+00:00"
     },
     {
       "authority_code": "EU",
@@ -289,19 +289,7 @@
       "snippet": "The European Commission has approved unconditionally, under the EU Merger Regulation, the proposed transaction by which Toyota Motor Corporation ('Toyota') acquires joint control of cellcentric alongside its existing shareholders, Daimler Truck and Volvo.",
       "category": "merger",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:56:57+00:00"
-    },
-    {
-      "authority_code": "HR",
-      "authority_name": "Croatian Competition Agency (AZTN)",
-      "country": "HR",
-      "title": "AZTN obustavio postupak protiv poduzetnika Aequitas, Geoprojekt, Eptisa Adria i Ad Con",
-      "url": "https://www.aztn.hr/aztn-obustavio-postupak-protiv-poduzetnika-aequitas-geoprojekt-eptisa-adria-i-ad-con/",
-      "date": "2026-12-21",
-      "snippet": "Agencija za zaštitu tržišnog natjecanja (dalje u tekstu: AZTN) donijela je 5. studenoga 2026. rješenje kojim se obustavlja postupak protiv poduzetnika Aequitas d.o.o., Geoprojekt d.d., Eptisa Adria d.o.o. i Ad Con d.o.o., budući da više ne postoje zakonske pretpostavke za njegovo daljnje vođenje u smislu članka 8. Zakona o zaštiti tržišnog natjecanja. AZTN je navedeni [&#8230;] Objava AZTN obustavio postupak protiv poduzetnika Aequitas, Geoprojekt, Eptisa Adria i Ad Con pojavila se prvi puta na AZTN .",
-      "category": "other",
-      "language": "en",
-      "source_fetched_at": "2026-12-29T12:57:47+00:00"
+      "source_fetched_at": "2026-12-30T12:09:08+00:00"
     },
     {
       "authority_code": "LT",
@@ -313,7 +301,7 @@
       "snippet": "Konkurencijos taryba, įvertinusi Vidaus reikalų ministerijos (VRM) parengtą metodikos, kuria būtų vadovaujamasi priimant sprendimus dėl vidaus sandorių sudarymo, projektą, pateikė esminių pastabų ir pasiūlymų. Institucijos nuomone, projektas turi būti...",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:16+00:00"
+      "source_fetched_at": "2026-12-30T12:15:39+00:00"
     },
     {
       "authority_code": "LT",
@@ -325,7 +313,7 @@
       "snippet": "Europos Komisija (EK) priėmė atnaujintą Bendrąjį bendrosios išimties reglamentą (BBIR), kuriuo siekiama supaprastinti valstybės pagalbos teikimo sąlygas, sumažinti administracinę naštą ir suteikti valstybėms narėms daugiau lankstumo remiant įvairias...",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:16+00:00"
+      "source_fetched_at": "2026-12-30T12:15:39+00:00"
     },
     {
       "authority_code": "EU",
@@ -337,7 +325,7 @@
       "snippet": "The European Commission has approved, under the EU Merger Regulation, the proposed acquisition by Boston Scientific Corporation ('Boston Scientific') of Penumbra, Inc. ('Penumbra'), subject to conditions.",
       "category": "merger",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:56:57+00:00"
+      "source_fetched_at": "2026-12-30T12:09:08+00:00"
     },
     {
       "authority_code": "UK",
@@ -349,7 +337,7 @@
       "snippet": "Department for Business, Innovation, Science and Trade accepts Competition and Markets Authority advice to release BAE Systems plc from undertakings under the Fair Trading Act 1973.",
       "category": "merger",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:57:06+00:00"
+      "source_fetched_at": "2026-12-30T12:09:16+00:00"
     },
     {
       "authority_code": "UK",
@@ -361,7 +349,7 @@
       "snippet": "Contractors and building surveyors accused of manipulating more than 1,100 tenders for construction work with schools, hospitals and housing projects among those impacted.",
       "category": "cartel",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:57:06+00:00"
+      "source_fetched_at": "2026-12-30T12:09:16+00:00"
     },
     {
       "authority_code": "LT",
@@ -373,7 +361,7 @@
       "snippet": "Konkurencijos taryboje šiandien įvertinti ir apdovanoti studentų konkurso geriausių darbų autoriai, kuriems atiteko piniginiai prizai ir atminimo dovanos.",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:16+00:00"
+      "source_fetched_at": "2026-12-30T12:15:39+00:00"
     },
     {
       "authority_code": "PT",
@@ -385,7 +373,7 @@
       "snippet": "Em 16 de dezembro de 2026,o Conselho de Administração da Autoridade da Concorrência, no uso da competência que lhe é conferida pela alínea d) do n.º 1 do artigo 19.º dos Estatutos, aprovados pelo Decreto-Lei n.º 125/2014, de 18 de agosto, delibera adotar uma decisão de não oposição à operação notificada, nos termos da alínea b) do n.º 1 do artigo 50.º da Lei da Concorrência, uma vez que a mesma não é suscetível de criar entraves significativos à concorrência efetiva no mercado nacional ou numa parte substancial deste",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:49+00:00"
+      "source_fetched_at": "2026-12-30T12:16:13+00:00"
     },
     {
       "authority_code": "UK",
@@ -397,7 +385,7 @@
       "snippet": "The CMA believes Healthcare Ireland’s proposal to sell all Hutchinson Homes sites could resolve local competition concerns from this completed transaction.",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:57:06+00:00"
+      "source_fetched_at": "2026-12-30T12:09:16+00:00"
     },
     {
       "authority_code": "LT",
@@ -409,7 +397,7 @@
       "snippet": "Suinteresuotieji asmenys kviečiami teikti savo nuomonę dėl optikos tinklus valdančių bendrovių „Beržūna“ ir „Baltic optics investments“ siūlomų įsipareigojimų. Jais, preliminariu Konkurencijos tarybos vertinimu, būtų išsaugota veiksminga konkurencija...",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:16+00:00"
+      "source_fetched_at": "2026-12-30T12:15:39+00:00"
     },
     {
       "authority_code": "LT",
@@ -421,7 +409,7 @@
       "snippet": "Konkurencijos taryba leido bendrovei „GTV Investments“ įsigyti 50 proc. įmonės „Nord Store“ akcijų ir perimti bendrąją jos kontrolę kartu su bendrove „Imlitex“.",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:16+00:00"
+      "source_fetched_at": "2026-12-30T12:15:39+00:00"
     },
     {
       "authority_code": "EU",
@@ -433,7 +421,7 @@
       "snippet": "The European Commission has adopted a new General Block Exemption Regulation (GBER) today. These new rules are simpler, updated and streamlined and give Member States more flexibility to grant State aid faster and with less administrative burden.",
       "category": "state_aid",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:56:57+00:00"
+      "source_fetched_at": "2026-12-30T12:09:08+00:00"
     },
     {
       "authority_code": "EU",
@@ -445,19 +433,7 @@
       "snippet": "The European Commission has adopted revised Guidelines on State aid for rescuing and restructuring non-financial undertakings in difficulty (Rescue and Restructuring Guidelines).",
       "category": "state_aid",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:56:57+00:00"
-    },
-    {
-      "authority_code": "LT",
-      "authority_name": "Konkurencijos taryba",
-      "country": "LT",
-      "title": "VYRIAUSYBĖ PRITARĖ SIŪLYMUI KEISTI KONKURENCIJOS ĮSTATYME ĮTVIRTINTĄ BAUDŲ SKAIČIAVIMO TVARKĄ",
-      "url": "https://kt.gov.lt/lt/naujienos/vyriausybe-pritare-siulymui-keisti-konkurencijos-istatyme-itvirtinta-baudu-skaiciavimo-tvarka",
-      "date": "2026-12-16",
-      "snippet": "Šiandien vykusiame posėdyje Vyriausybė pritarė Ekonomikos ir inovacijų ministerijos parengtam Konkurencijos įstatymo projektui. Juo atsisakoma Europos Sąjungos teisei prieštaraujančios taisyklės, reikšmingai mažinančios baudas už konkurencijos teisės...",
-      "category": "other",
-      "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:16+00:00"
+      "source_fetched_at": "2026-12-30T12:09:08+00:00"
     },
     {
       "authority_code": "PT",
@@ -469,19 +445,7 @@
       "snippet": "Comunicado 16/2026",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:49+00:00"
-    },
-    {
-      "authority_code": "HR",
-      "authority_name": "Croatian Competition Agency (AZTN)",
-      "country": "HR",
-      "title": "Predsjednica Vijeća AZTN-a održala predavanje studentima Sveučilišta Jurja Dobrile u Puli i gostovala na HRT Radio Puli",
-      "url": "https://www.aztn.hr/predsjednica-vijeca-aztn-a-odrzala-predavanje-studentima-sveucilista-jurja-dobrile-u-puli-i-gostovala-na-hrt-radio-puli/",
-      "date": "2026-12-15",
-      "snippet": "Predsjednica Vijeća Agencije za zaštitu tržišnog natjecanja (AZTN), dr. sc. Mirta Kapural, održala je 14. prosinca 2026. godine gostujuće predavanje studentima Katedre za nacionalnu i međunarodnu ekonomiju Fakulteta ekonomije i turizma „Dr. Mijo Mirković” Sveučilišta Jurja Dobrile u Puli. U uvodnom dijelu predavanja predstavila je djelokrug rada i nadležnosti AZTN-a, ključne aktivnosti Agencije te njezinu [&#8230;] Objava Predsjednica Vijeća AZTN-a održala predavanje studentima Sveučilišta Jurja Dobrile u Puli i gostovala na HRT Radio Puli pojavila se prvi puta na AZTN .",
-      "category": "other",
-      "language": "en",
-      "source_fetched_at": "2026-12-29T12:57:47+00:00"
+      "source_fetched_at": "2026-12-30T12:16:13+00:00"
     },
     {
       "authority_code": "PT",
@@ -493,7 +457,7 @@
       "snippet": "Em 11 de dezembro de 2026,o Conselho de Administração da Autoridade da Concorrência, no uso da competência que lhe é conferida pela alínea d) do n.º 1 do artigo 19.º dos Estatutos, aprovados pelo Decreto-Lei n.º 125/2014, de 18 de agosto, delibera adotar uma decisão de não oposição à operação de concentração, nos termos da alínea b) do n.º 1 do artigo 50.º da Lei da Concorrência, uma vez que a mesma não é suscetível de criar entraves significativos à concorrência efetiva no mercado nacional ou numa parte substancial deste.",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:49+00:00"
+      "source_fetched_at": "2026-12-30T12:16:13+00:00"
     },
     {
       "authority_code": "UK",
@@ -505,7 +469,7 @@
       "snippet": "Interim measures imposed today will remain in place while the CMA investigates whether Meta has broken UK competition law",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:57:06+00:00"
+      "source_fetched_at": "2026-12-30T12:09:16+00:00"
     },
     {
       "authority_code": "UK",
@@ -517,7 +481,7 @@
       "snippet": "CMA’s independent inquiry group concludes deal would reduce broadband competition.",
       "category": "merger",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:57:06+00:00"
+      "source_fetched_at": "2026-12-30T12:09:16+00:00"
     },
     {
       "authority_code": "MT",
@@ -529,7 +493,7 @@
       "snippet": "The Malta Competition and Consumer Affairs Authority (MCCAA) would like to inform the public about the dangers associated with the...",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:34+00:00"
+      "source_fetched_at": "2026-12-30T12:15:54+00:00"
     },
     {
       "authority_code": "MT",
@@ -541,7 +505,7 @@
       "snippet": "As part of its ongoing market surveillance of product safety, the Malta Competition and Consumer Affairs Authority (MCCAA) is warning...",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:34+00:00"
+      "source_fetched_at": "2026-12-30T12:15:54+00:00"
     },
     {
       "authority_code": "MT",
@@ -553,7 +517,7 @@
       "snippet": "The Office for Competition approves the Creation of a Full Function Joint Venture between JJMP Pharmaceuticals Ltd and Mint Health...",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:34+00:00"
+      "source_fetched_at": "2026-12-30T12:15:54+00:00"
     },
     {
       "authority_code": "UK",
@@ -565,19 +529,7 @@
       "snippet": "CMA finds fuel retailers charge higher prices where local competition is weak.",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:57:06+00:00"
-    },
-    {
-      "authority_code": "HR",
-      "authority_name": "Croatian Competition Agency (AZTN)",
-      "country": "HR",
-      "title": "Održan Globalni forum i sastanci OECD-ovog Odbora za tržišno natjecanje u Parizu – 7. do 11. prosinca 2026.",
-      "url": "https://www.aztn.hr/odrzan-globalni-forum-i-sastanci-oecd-ovog-odbora-za-trzisno-natjecanje-u-parizu-2/",
-      "date": "2026-12-11",
-      "snippet": "U Parizu su od 7. do 11. prosinca 2026. godine održani Globalni forum za tržišno natjecanje te sastanci OECD-ovog Odbora za tržišno natjecanje. Na navedenim događanjima Agenciju za zaštitu tržišnog natjecanja predstavljali su predsjednica Vijeća, dr. sc. Mirta Kapural i voditelj Odjela za međunarodnu i europsku suradnju Sandi Valentinc. Suradnja AZTN-a s OECD-om odvija se [&#8230;] Objava Održan Globalni forum i sastanci OECD-ovog Odbora za tržišno natjecanje u Parizu &#8211; 7. do 11. prosinca 2026. pojavila se prvi puta na AZTN .",
-      "category": "other",
-      "language": "en",
-      "source_fetched_at": "2026-12-29T12:57:47+00:00"
+      "source_fetched_at": "2026-12-30T12:09:16+00:00"
     },
     {
       "authority_code": "MT",
@@ -589,7 +541,7 @@
       "snippet": "In terms of regulation 5(4) of the Control of Concentrations Regulations, 2002 published in Legal Notice 294 of 2002, the...",
       "category": "merger",
       "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:34+00:00"
+      "source_fetched_at": "2026-12-30T12:15:54+00:00"
     },
     {
       "authority_code": "EU",
@@ -601,7 +553,7 @@
       "snippet": "The European Commission services, more specifically the Directorate-General for Competition, and the Comisión Nacional Antimonopolio (CNA), Mexico's competition authority, have agreed today a new cooperation arrangement between the EU and Mexico on competition matters.",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:56:57+00:00"
+      "source_fetched_at": "2026-12-30T12:09:08+00:00"
     },
     {
       "authority_code": "UK",
@@ -613,7 +565,7 @@
       "snippet": "Investigation will assess whether Meta has broken UK competition law.",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:57:06+00:00"
+      "source_fetched_at": "2026-12-30T12:09:16+00:00"
     },
     {
       "authority_code": "PT",
@@ -625,19 +577,7 @@
       "snippet": "Comunicado 15/2026A Autoridade da Concorrência (AdC) publicou um novo short paper no qual analisa os riscos para a concorrência e as implicações para a aplicação do direito da concorrência decorrentes do uso de agentes de IA (Inteligência Artificial).&nbsp;Os agentes de IA representam um novo avanço no setor da IA generativa e são sistemas capazes de agir com autonomia por conta de consumidores ou empresas, como por exemplo, comparar viagens e reservar um voo dentro do orçamento indicado pelo utilizador.&nbsp;",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:49+00:00"
-    },
-    {
-      "authority_code": "HR",
-      "authority_name": "Croatian Competition Agency (AZTN)",
-      "country": "HR",
-      "title": "Europska komisija donijela nove Smjernice EU-a o koncentracijama",
-      "url": "https://www.aztn.hr/europska-komisija-donijela-nove-smjernice-eu-a-o-koncentracijama/",
-      "date": "2026-12-08",
-      "snippet": "Europska komisija donijela je 7.12.2026. godine nove Smjernice EU-a o koncentracijama, čime je okončan postupak preispitivanja i povijesna reforma kontrole koncentracija u EU-u. Novim se smjernicama modernizira način na koji Komisija procjenjuje učinak koncentracija na tržišno natjecanje kako bi se uzele u obzir aktualne promjene u geopolitičkom i trgovinskom kontekstu te sve veća važnost industrijskih [&#8230;] Objava Europska komisija donijela nove Smjernice EU-a o koncentracijama pojavila se prvi puta na AZTN .",
-      "category": "other",
-      "language": "en",
-      "source_fetched_at": "2026-12-29T12:57:47+00:00"
+      "source_fetched_at": "2026-12-30T12:16:13+00:00"
     },
     {
       "authority_code": "EU",
@@ -649,7 +589,7 @@
       "snippet": "The European Commission has approved, under EU State aid rules, Greece's plans to compensate Hellenic Post (‘ELTA') for providing universal postal services throughout Greece between 2021 and 2028.",
       "category": "state_aid",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:56:57+00:00"
+      "source_fetched_at": "2026-12-30T12:09:08+00:00"
     },
     {
       "authority_code": "EU",
@@ -661,7 +601,7 @@
       "snippet": "The European Commission has adopted today the new EU Merger Guidelines, marking the end of an ambitious review process and a once-in-a-generation reform in EU merger control.",
       "category": "merger",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:56:57+00:00"
+      "source_fetched_at": "2026-12-30T12:09:08+00:00"
     },
     {
       "authority_code": "PT",
@@ -673,7 +613,7 @@
       "snippet": "Em 4 de dezembro de 2026,o Conselho de Administração da Autoridade da Concorrência, no uso da competência que lhe é conferida pela alínea d) do n.º 1 do artigo 19.º dos Estatutos, aprovados pelo Decreto-Lei n.º 125/2014, de 18 de agosto, adota uma decisão de não oposição à operação de concentração, nos termos da alínea b) do n.º 1 do artigo 50.º da Lei da Concorrência, uma vez que a mesma não é suscetível de criar entraves significativos à concorrência efetiva no território nacional ou numa parte substancial deste.",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:49+00:00"
+      "source_fetched_at": "2026-12-30T12:16:13+00:00"
     },
     {
       "authority_code": "EU",
@@ -685,19 +625,7 @@
       "snippet": "The European Commission has approved, under EU State aid rules, a €2.1 billion German, Luxemburgish and Austrian scheme to support the production of synthetic aviation fuel (eSAF) in the European Economic Area (EEA).",
       "category": "state_aid",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:56:57+00:00"
-    },
-    {
-      "authority_code": "HR",
-      "authority_name": "Croatian Competition Agency (AZTN)",
-      "country": "HR",
-      "title": "AZTN u Ministarstvu regionalnog razvoja i fondova Europske unije: O namještanju ponuda u postupcima javne nabave",
-      "url": "https://www.aztn.hr/aztn-u-ministarstvu-regionalnog-razvoja-i-fondova-europske-unije-o-namjestanju-ponuda-u-postupcima-javne-nabave/",
-      "date": "2026-12-03",
-      "snippet": "Na poziv Ministarstva regionalnog razvoja i fondova Europske unije predsjednica Vijeća za zaštitu tržišnog natjecanja dr. sc. Mirta Kapural, dipl. iur. i Tadija Kristić, samostalni savjetnik u Odjelu za digitalna pitanja, forenziku i informatiku, sudjelovali su 2. prosinca 2026. u Ministarstvu regionalnog razvoja i fondova Europske unije na sastanku Mreže za upravljanje nepravilnostima. Mrežu za [&#8230;] Objava AZTN u Ministarstvu regionalnog razvoja i fondova Europske unije: O namještanju ponuda u postupcima javne nabave pojavila se prvi puta na AZTN .",
-      "category": "other",
-      "language": "en",
-      "source_fetched_at": "2026-12-29T12:57:47+00:00"
+      "source_fetched_at": "2026-12-30T12:09:08+00:00"
     },
     {
       "authority_code": "MT",
@@ -709,7 +637,7 @@
       "snippet": "The MCCAAA steps up technical training for the lifts sector and beyond The first cohort of the MCCAA Lifts ACAB...",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:34+00:00"
+      "source_fetched_at": "2026-12-30T12:15:54+00:00"
     },
     {
       "authority_code": "MT",
@@ -721,19 +649,7 @@
       "snippet": "In terms of regulation 5(4) of the Control of Concentrations Regulations, 2002 published in Legal Notice 294 of 2002, the...",
       "category": "merger",
       "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:34+00:00"
-    },
-    {
-      "authority_code": "HR",
-      "authority_name": "Croatian Competition Agency (AZTN)",
-      "country": "HR",
-      "title": "AZTN analizirao odnose trgovaca, banaka i kartičnih shema u kontekstu promotivnih akcija",
-      "url": "https://www.aztn.hr/aztn-analizirao-odnose-trgovaca-banaka-i-karticnih-shema-u-kontekstu-promotivnih-akcija/",
-      "date": "2026-11-27",
-      "snippet": "Agencija za zaštitu tržišnog natjecanja (AZTN) provela je analizu tržišnih odnosa između trgovaca tehničkom robom i elektronikom, banaka i kartičnih platnih shema u kontekstu promotivnih akcija u kojima je ostvarivanje popusta uvjetovano plaćanjem određenim kreditnim ili debitnim karticama. Analizom su obuhvaćena tri međusobno povezana tržišta u Republici Hrvatskoj: tržište maloprodaje tehničke robe i elektronike, koje [&#8230;] Objava AZTN analizirao odnose trgovaca, banaka i kartičnih shema u kontekstu promotivnih akcija pojavila se prvi puta na AZTN .",
-      "category": "other",
-      "language": "en",
-      "source_fetched_at": "2026-12-29T12:57:47+00:00"
+      "source_fetched_at": "2026-12-30T12:15:54+00:00"
     },
     {
       "authority_code": "UK",
@@ -745,7 +661,7 @@
       "snippet": "The CMA has today published interim findings in its market study into the UK’s £8 billion private dentistry market.",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:57:06+00:00"
+      "source_fetched_at": "2026-12-30T12:09:16+00:00"
     },
     {
       "authority_code": "MT",
@@ -757,7 +673,7 @@
       "snippet": "The Malta Competition and Consumer Affairs Authority (MCCAA) announced the winners of the eleventh edition of Premju Servizz bi Tbissima...",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:34+00:00"
+      "source_fetched_at": "2026-12-30T12:15:54+00:00"
     },
     {
       "authority_code": "UK",
@@ -769,7 +685,7 @@
       "snippet": "3 fragrance suppliers broke competition law by coordinating their approach to pricing strategies and commercial negotiations.",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:57:06+00:00"
+      "source_fetched_at": "2026-12-30T12:09:16+00:00"
     },
     {
       "authority_code": "UK",
@@ -781,7 +697,7 @@
       "snippet": "The CMA believes remedies offered could resolve its concerns over AkzoNobel’s acquisition of Axalta Coatings.",
       "category": "merger",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:57:06+00:00"
+      "source_fetched_at": "2026-12-30T12:09:16+00:00"
     },
     {
       "authority_code": "MT",
@@ -793,7 +709,7 @@
       "snippet": "The Malta Competition and Consumer Affairs Authority (MCCAA) and the Occupational Health and Safety Authority (OHSA) have strengthened their collaboration...",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:34+00:00"
+      "source_fetched_at": "2026-12-30T12:15:54+00:00"
     },
     {
       "authority_code": "MT",
@@ -805,43 +721,7 @@
       "snippet": "In terms of regulation 5(4) of the Control of Concentrations Regulations, 2002 published in Legal Notice 294 of 2002, the...",
       "category": "merger",
       "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:34+00:00"
-    },
-    {
-      "authority_code": "HR",
-      "authority_name": "Croatian Competition Agency (AZTN)",
-      "country": "HR",
-      "title": "AZTN kaznio Granolio d.d., Zagreb s 150.000,00 eura zbog nametanja nepoštenih trgovačkih praksi",
-      "url": "https://www.aztn.hr/aztn-kaznio-granolio-d-d-zagreb-s-150-00000-eura-zbog-nametanja-nepostenih-trgovackih-praksi/",
-      "date": "2026-11-19",
-      "snippet": "Agencija za zaštitu tržišnog natjecanja (dalje u tekstu: AZTN) je zbog teške povrede Zakona o zabrani nepoštenih trgovačkih praksi u lancu opskrbe hranom (dalje u tekstu: ZNTP), kaznila Granolio d.d., Zagreb (dalje u tekstu: Granolio d.d.) s 150.000,00 eura. AZTN je pokrenuo upravni postupak po službenoj dužnosti protiv kupca Granolio d.d., radi utvrđivanja je li [&#8230;] Objava AZTN kaznio Granolio d.d., Zagreb s 150.000,00 eura zbog nametanja nepoštenih trgovačkih praksi pojavila se prvi puta na AZTN .",
-      "category": "other",
-      "language": "en",
-      "source_fetched_at": "2026-12-29T12:57:47+00:00"
-    },
-    {
-      "authority_code": "HR",
-      "authority_name": "Croatian Competition Agency (AZTN)",
-      "country": "HR",
-      "title": "Predsjednik portugalskog tijela za zaštitu tržišnog natjecanja posjetio AZTN",
-      "url": "https://www.aztn.hr/predsjednik-portugalskog-tijela-za-zastitu-trzisnog-natjecanja-posjetio-aztn/",
-      "date": "2026-11-13",
-      "snippet": "Agenciju za zaštitu tržišnog natjecanja (AZTN) u petak, 13. studenoga 2026., posjetio je prof. dr. Nuno Cunha Rodrigues, predsjednik portugalskog tijela za zaštitu tržišnog natjecanja- Autoridade da Concorrência. Posjet je bio prilika za susret i razmjenu iskustava između predstavnika dvaju nacionalnih tijela za zaštitu tržišnog natjecanja, s posebnim naglaskom na aktualne izazove i pitanja iz [&#8230;] Objava Predsjednik portugalskog tijela za zaštitu tržišnog natjecanja posjetio AZTN pojavila se prvi puta na AZTN .",
-      "category": "other",
-      "language": "en",
-      "source_fetched_at": "2026-12-29T12:57:47+00:00"
-    },
-    {
-      "authority_code": "HR",
-      "authority_name": "Croatian Competition Agency (AZTN)",
-      "country": "HR",
-      "title": "Predsjednica Vijeća AZTN-a sudjelovala na međunarodnoj konferenciji „Public Procurement – A New Way Forward”",
-      "url": "https://www.aztn.hr/predsjednica-vijeca-aztn-a-sudjelovala-na-medunarodnoj-konferenciji-public-procurement-a-new-way-forward/",
-      "date": "2026-11-12",
-      "snippet": "Predsjednica Vijeća za zaštitu tržišnog natjecanja, dr. sc. Mirta Kapural, sudjelovala je 12. studenoga 2026. na međunarodnoj konferenciji „Public Procurement – A New Way Forward”, održanoj u organizaciji Pravnog fakulteta Sveučilišta u Zagrebu i Državne komisije za kontrolu postupaka javne nabave (DKOM). Konferencija je okupila predstavnike europskih institucija, akademske zajednice, nadležnih tijela i stručnjake iz [&#8230;] Objava Predsjednica Vijeća AZTN-a sudjelovala na međunarodnoj konferenciji „Public Procurement – A New Way Forward” pojavila se prvi puta na AZTN .",
-      "category": "other",
-      "language": "en",
-      "source_fetched_at": "2026-12-29T12:57:47+00:00"
+      "source_fetched_at": "2026-12-30T12:15:54+00:00"
     },
     {
       "authority_code": "FR",
@@ -853,7 +733,7 @@
       "snippet": "Le concours de l'Autorité Direction de l’organisation du Concours concours@autoritedelaconcurrence.fr",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:58:50+00:00"
+      "source_fetched_at": "2026-12-30T12:14:23+00:00"
     },
     {
       "authority_code": "FR",
@@ -865,7 +745,7 @@
       "snippet": "Renseignements relatifs au demandeur de clémence Entreprise (nom, adresse postale) * Email * Représentant mandaté aux fins de la présentation de la demande Renseignements relatifs aux pratiques concernées Participants (nom, adresse) * Produits en cause (nature et usage) * Territoires affectés * Nature des pratiques concernées * Durée des pratiques concernées * Le ou les Etats membres où les preuves des pratiques concernées sont susceptibles de se trouver * Autres informations utiles Information sur l'existence d'éventuelles autres demandes de clémence Nom des autorités de concurrence auprès de",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:58:50+00:00"
+      "source_fetched_at": "2026-12-30T12:14:23+00:00"
     },
     {
       "authority_code": "FR",
@@ -877,91 +757,7 @@
       "snippet": "Renseignements relatifs au demandeur de clémence Entreprise (nom, adresse postale) * Email * Représentant mandaté aux fins de la présentation de la demande Renseignements relatifs aux pratiques concernées Participants (nom, adresse) * Produits en cause (nature et usage) * Territoires affectés * Nature des pratiques concernées * Durée des pratiques concernées * Le ou les Etats membres où les preuves des pratiques concernées sont susceptibles de se trouver * Autres informations utiles Information sur l'existence d'éventuelles autres demandes de clémence Nom des autorités de concurrence auprès de",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:58:50+00:00"
-    },
-    {
-      "authority_code": "SK",
-      "authority_name": "Protimonopolný úrad SR (PMÚ)",
-      "country": "SK",
-      "title": "Invitation to AMO Competition Conference",
-      "url": "https://www.antimon.gov.sk/invitation-to-amo-competition-conference/",
-      "date": "2025-04-29",
-      "snippet": "The conference takes place on 5 June 2025 at the Waterworks museum in Bratislava.",
-      "category": "other",
-      "language": "en",
-      "source_fetched_at": "2026-12-29T13:04:15+00:00"
-    },
-    {
-      "authority_code": "SK",
-      "authority_name": "Protimonopolný úrad SR (PMÚ)",
-      "country": "SK",
-      "title": "The Antimonopoly Office of the Slovak Republic Imposed a Fine Exceeding EUR 675,000 for the Abuse of Dominance",
-      "url": "https://www.antimon.gov.sk/the-antimonopoly-office-of-the-slovak-republic-imposed-a-fine-exceeding-eur-675000-for-the-abuse-of-dominance/",
-      "date": "2025-02-12",
-      "snippet": "",
-      "category": "antitrust",
-      "language": "en",
-      "source_fetched_at": "2026-12-29T13:04:15+00:00"
-    },
-    {
-      "authority_code": "SK",
-      "authority_name": "Protimonopolný úrad SR (PMÚ)",
-      "country": "SK",
-      "title": "SECTORAL REPORT: Sectoral investigation in the construction of fibre networks on power poles and the access to them continues",
-      "url": "https://www.antimon.gov.sk/sectoral-report-sectoral-investigation-in-the-construction-of-fibre-networks-on-power-poles-and-the-access-to-them-continues/",
-      "date": "2024-11-08",
-      "snippet": "",
-      "category": "other",
-      "language": "en",
-      "source_fetched_at": "2026-12-29T13:04:15+00:00"
-    },
-    {
-      "authority_code": "SK",
-      "authority_name": "Protimonopolný úrad SR (PMÚ)",
-      "country": "SK",
-      "title": "CARTELS: AMO conducted inspections at undertakings in health sector",
-      "url": "https://www.antimon.gov.sk/cartels-amo-conducted-inspections-at-undertakings-in-health-sector/",
-      "date": "2024-10-14",
-      "snippet": "",
-      "category": "cartel",
-      "language": "en",
-      "source_fetched_at": "2026-12-29T13:04:15+00:00"
-    },
-    {
-      "authority_code": "SK",
-      "authority_name": "Protimonopolný úrad SR (PMÚ)",
-      "country": "SK",
-      "title": "CARTELS: AMO fined an undertaking for refusing to submit key information",
-      "url": "https://www.antimon.gov.sk/cartels-amo-fined-an-undertaking-for-refusing-to-submit-key-information/",
-      "date": "2024-10-10",
-      "snippet": "The undertaking operates in the field of hosting and domain services.",
-      "category": "cartel",
-      "language": "en",
-      "source_fetched_at": "2026-12-29T13:04:15+00:00"
-    },
-    {
-      "authority_code": "SK",
-      "authority_name": "Protimonopolný úrad SR (PMÚ)",
-      "country": "SK",
-      "title": "Council of AMO upheld 21 million euro fine for a failure to notify a merger and its premature implementation",
-      "url": "https://www.antimon.gov.sk/council-of-amo-upheld-21-million-euro-fine-for-a-failure-to-notify-a-merger-and-its-premature-implementation/",
-      "date": "2024-10-08",
-      "snippet": "",
-      "category": "merger",
-      "language": "en",
-      "source_fetched_at": "2026-12-29T13:04:15+00:00"
-    },
-    {
-      "authority_code": "SK",
-      "authority_name": "Protimonopolný úrad SR (PMÚ)",
-      "country": "SK",
-      "title": "Council of AMO factually upheld AMO´s first-instance decision on a cartel in public tender concerning food industry",
-      "url": "https://www.antimon.gov.sk/council-of-amo-factually-upheld-amos-first-instance-decision-on-a-cartel-in-public-tender-concerning-food-industry/",
-      "date": "2024-10-03",
-      "snippet": "",
-      "category": "cartel",
-      "language": "en",
-      "source_fetched_at": "2026-12-29T13:04:15+00:00"
+      "source_fetched_at": "2026-12-30T12:14:23+00:00"
     },
     {
       "authority_code": "FR",
@@ -973,7 +769,7 @@
       "snippet": "Txaran Echegu Rapporteur à l'Autorité txaran.echegu@autoritedelaconcurrence.fr",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:58:50+00:00"
+      "source_fetched_at": "2026-12-30T12:14:23+00:00"
     },
     {
       "authority_code": "FR",
@@ -985,43 +781,7 @@
       "snippet": "Valentin Baudin Rapporteur à l'Autorité valentin.baudin@autoritedelaconcurrence.fr",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:58:50+00:00"
-    },
-    {
-      "authority_code": "SK",
-      "authority_name": "Protimonopolný úrad SR (PMÚ)",
-      "country": "SK",
-      "title": "Joint statement by ECN on EC Guidelines on abusive exclusionary conduct by dominant undertakings",
-      "url": "https://www.antimon.gov.sk/joint-statement-by-ecn-on-ec-guidelines-on-abusive-exclusionary-conduct-by-dominant-undertakings/",
-      "date": "2024-09-02",
-      "snippet": "",
-      "category": "antitrust",
-      "language": "en",
-      "source_fetched_at": "2026-12-29T13:04:15+00:00"
-    },
-    {
-      "authority_code": "SK",
-      "authority_name": "Protimonopolný úrad SR (PMÚ)",
-      "country": "SK",
-      "title": "The Council of AMO decided on a cartel in public procurement related to gastrotechnology",
-      "url": "https://www.antimon.gov.sk/the-council-of-amo-decided-on-a-cartel-in-public-procurement-related-to-gastrotechnology/",
-      "date": "2024-07-16",
-      "snippet": "",
-      "category": "cartel",
-      "language": "en",
-      "source_fetched_at": "2026-12-29T13:04:15+00:00"
-    },
-    {
-      "authority_code": "SK",
-      "authority_name": "Protimonopolný úrad SR (PMÚ)",
-      "country": "SK",
-      "title": "CARTELS: AMO initiated an administrative proceeding regarding a possible cartel agreement between entrepreneurs in the field of medicines supply and distribution",
-      "url": "https://www.antimon.gov.sk/cartels-amo-initiated-an-administrative-proceeding-regarding-a-possible-cartel-agreement-between-entrepreneurs-in-the-field-of-medicines-supply-and-distribution/",
-      "date": "2024-06-26",
-      "snippet": "",
-      "category": "cartel",
-      "language": "en",
-      "source_fetched_at": "2026-12-29T13:04:15+00:00"
+      "source_fetched_at": "2026-12-30T12:14:23+00:00"
     },
     {
       "authority_code": "FR",
@@ -1033,7 +793,7 @@
       "snippet": "Nicola Crawford Communications Officer +33155040151 nicola.crawford@autoritedelaconcurrence.fr",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:58:50+00:00"
+      "source_fetched_at": "2026-12-30T12:14:23+00:00"
     },
     {
       "authority_code": "FR",
@@ -1045,7 +805,7 @@
       "snippet": "21-A-07 10 mai 2021 Secteur: Transports Consulter l'avis 789.25 Ko Résumé La SA SNCF Voyageurs et la SAS Fret SNCF sont soumises aux obligations de séparation comptable prévues aux articles L. 2123-1-1 et L. 2144-1 du code des transports. SNCF Voyageurs est en outre soumise à des obligations de séparation comptable spécifiques au titre de ses activités conventionnées de transport ferroviaire de voyageurs prévues à l’article L. 2144-2 du code des transports. En 2017, afin de préciser le cadre juridique applicable aux obligations en matière de séparation comptable, l’ARAFER, à laquelle a succédé",
       "category": "merger",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:58:50+00:00"
+      "source_fetched_at": "2026-12-30T12:14:23+00:00"
     },
     {
       "authority_code": "FR",
@@ -1057,7 +817,7 @@
       "snippet": "",
       "category": "merger",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:58:50+00:00"
+      "source_fetched_at": "2026-12-30T12:14:23+00:00"
     },
     {
       "authority_code": "FR",
@@ -1069,7 +829,7 @@
       "snippet": "",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:58:50+00:00"
+      "source_fetched_at": "2026-12-30T12:14:23+00:00"
     },
     {
       "authority_code": "FR",
@@ -1081,7 +841,7 @@
       "snippet": "",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:58:50+00:00"
+      "source_fetched_at": "2026-12-30T12:14:23+00:00"
     },
     {
       "authority_code": "GR",
@@ -1093,7 +853,7 @@
       "snippet": "Lorem ipsum ad his scripta blandit partiendo, eum fastidii accumsan euripidis in, eum liber hendrerit an. Qui ut wisi vocibus suscipiantur, quo dicit ridens inciderint id. Quo mundi lobortis reformidans eu, legimus senseritdefiniebas an eos. Eu sit tincidunt incorrupte definitionem, vis mutat affert percipit cu, eirmod consectetuer signiferumque eu per. In usu latineequidem dolores. Quo no falli viris intellegam, ut fugit veritus placeratper. Ius id vidit volumus mandamus, vide veritus democritum te nec, ei eosdebet libris consulatu.",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:59:02+00:00"
+      "source_fetched_at": "2026-12-30T12:14:33+00:00"
     },
     {
       "authority_code": "BG",
@@ -1105,7 +865,7 @@
       "snippet": "",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:57:39+00:00"
+      "source_fetched_at": "2026-12-30T12:09:40+00:00"
     },
     {
       "authority_code": "BG",
@@ -1117,7 +877,7 @@
       "snippet": "",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:57:39+00:00"
+      "source_fetched_at": "2026-12-30T12:09:40+00:00"
     },
     {
       "authority_code": "BG",
@@ -1129,7 +889,7 @@
       "snippet": "",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:57:39+00:00"
+      "source_fetched_at": "2026-12-30T12:09:40+00:00"
     },
     {
       "authority_code": "BG",
@@ -1141,7 +901,7 @@
       "snippet": "",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:57:39+00:00"
+      "source_fetched_at": "2026-12-30T12:09:40+00:00"
     },
     {
       "authority_code": "BG",
@@ -1153,7 +913,7 @@
       "snippet": "",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:57:39+00:00"
+      "source_fetched_at": "2026-12-30T12:09:40+00:00"
     },
     {
       "authority_code": "BG",
@@ -1165,7 +925,7 @@
       "snippet": "",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:57:39+00:00"
+      "source_fetched_at": "2026-12-30T12:09:40+00:00"
     },
     {
       "authority_code": "BG",
@@ -1177,7 +937,7 @@
       "snippet": "",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:57:39+00:00"
+      "source_fetched_at": "2026-12-30T12:09:40+00:00"
     },
     {
       "authority_code": "BG",
@@ -1189,7 +949,7 @@
       "snippet": "",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:57:39+00:00"
+      "source_fetched_at": "2026-12-30T12:09:40+00:00"
     },
     {
       "authority_code": "BG",
@@ -1201,7 +961,7 @@
       "snippet": "",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:57:39+00:00"
+      "source_fetched_at": "2026-12-30T12:09:40+00:00"
     },
     {
       "authority_code": "BG",
@@ -1213,127 +973,7 @@
       "snippet": "",
       "category": "other",
       "language": "en",
-      "source_fetched_at": "2026-12-29T12:57:39+00:00"
-    },
-    {
-      "authority_code": "PL",
-      "authority_name": "Urząd Ochrony Konkurencji i Konsumentów (UOKiK)",
-      "country": "PL",
-      "title": "Collusion in the ambulance market? President of UOKiK accuses ambulance suppliers of market allocation and bid rigging",
-      "url": "https://uokik.gov.pl/en/news?category=9",
-      "date": null,
-      "snippet": "",
-      "category": "cartel",
-      "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:46+00:00"
-    },
-    {
-      "authority_code": "PL",
-      "authority_name": "Urząd Ochrony Konkurencji i Konsumentów (UOKiK)",
-      "country": "PL",
-      "title": "Collusion in the ambulance market? President of UOKiK accuses ambulance suppliers of market allocation and bid rigging",
-      "url": "https://uokik.gov.pl/en/collusion-in-the-ambulance-market-president-of-uokik-accuses-ambulance-suppliers-of-market-allocation-and-bid-rigging",
-      "date": null,
-      "snippet": "",
-      "category": "cartel",
-      "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:46+00:00"
-    },
-    {
-      "authority_code": "PL",
-      "authority_name": "Urząd Ochrony Konkurencji i Konsumentów (UOKiK)",
-      "country": "PL",
-      "title": "A loan with a costly surprise: credit intermediary fined nearly PLN 10 million",
-      "url": "https://uokik.gov.pl/en/a-loan-with-a-costly-surprise-credit-intermediary-fined-nearly-pln-10-million",
-      "date": null,
-      "snippet": "",
-      "category": "other",
-      "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:46+00:00"
-    },
-    {
-      "authority_code": "PL",
-      "authority_name": "Urząd Ochrony Konkurencji i Konsumentów (UOKiK)",
-      "country": "PL",
-      "title": "A shared route to bid rigging in a tender worth over PLN 1 billion",
-      "url": "https://uokik.gov.pl/en/a-shared-route-to-bid-rigging-in-a-tender-worth-over-pln-1-billion",
-      "date": null,
-      "snippet": "",
-      "category": "cartel",
-      "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:46+00:00"
-    },
-    {
-      "authority_code": "PL",
-      "authority_name": "Urząd Ochrony Konkurencji i Konsumentów (UOKiK)",
-      "country": "PL",
-      "title": "They promised green deliveries but failed to deliver. President of UOKiK imposes fines on InPost, DPD and DHL for greenwashing",
-      "url": "https://uokik.gov.pl/en/they-promised-green-deliveries-but-failed-to-deliver-president-of-uokik-imposes-fines-on-inpost-dpd-and-dhl-for-greenwashing",
-      "date": null,
-      "snippet": "",
-      "category": "other",
-      "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:46+00:00"
-    },
-    {
-      "authority_code": "PL",
-      "authority_name": "Urząd Ochrony Konkurencji i Konsumentów (UOKiK)",
-      "country": "PL",
-      "title": "One loan after another, until you struggle to keep up. Our warning: before you borrow – check, read and ask questions!",
-      "url": "https://uokik.gov.pl/en/one-loan-after-another-until-you-struggle-to-keep-up-our-warning-before-you-borrow-check-read-and-ask-questions",
-      "date": null,
-      "snippet": "",
-      "category": "other",
-      "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:46+00:00"
-    },
-    {
-      "authority_code": "PL",
-      "authority_name": "Urząd Ochrony Konkurencji i Konsumentów (UOKiK)",
-      "country": "PL",
-      "title": "Discounted price in the advert, but not on the bill – Netia fined over PLN 16 million",
-      "url": "https://uokik.gov.pl/en/discounted-price-in-the-advert-but-not-on-the-bill-netia-fined-over-pln-16-million",
-      "date": null,
-      "snippet": "",
-      "category": "other",
-      "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:46+00:00"
-    },
-    {
-      "authority_code": "PL",
-      "authority_name": "Urząd Ochrony Konkurencji i Konsumentów (UOKiK)",
-      "country": "PL",
-      "title": "More promotions, less price clarity – allegations against Żabka and Dino",
-      "url": "https://uokik.gov.pl/en/more-promotions-less-price-clarity-allegations-against-zabka-and-dino",
-      "date": null,
-      "snippet": "",
-      "category": "other",
-      "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:46+00:00"
-    },
-    {
-      "authority_code": "PL",
-      "authority_name": "Urząd Ochrony Konkurencji i Konsumentów (UOKiK)",
-      "country": "PL",
-      "title": "Google to refund PLN 33 million to consumers following intervention by the President of UOKiK",
-      "url": "https://uokik.gov.pl/en/google-to-refund-pln-33-million-to-consumers-following-intervention-by-the-president-of-uokik",
-      "date": null,
-      "snippet": "",
-      "category": "other",
-      "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:46+00:00"
-    },
-    {
-      "authority_code": "PL",
-      "authority_name": "Urząd Ochrony Konkurencji i Konsumentów (UOKiK)",
-      "country": "PL",
-      "title": "KredytOK? Not Quite – Capital Service Fined by the President of UOKiK",
-      "url": "https://uokik.gov.pl/en/kredytok-not-quite-capital-service-fined-by-the-president-of-uokik",
-      "date": null,
-      "snippet": "",
-      "category": "other",
-      "language": "en",
-      "source_fetched_at": "2026-12-29T13:00:46+00:00"
+      "source_fetched_at": "2026-12-30T12:09:40+00:00"
     }
   ],
   "errors": [
@@ -1348,6 +988,10 @@
     {
       "authority_code": "BE",
       "error": "HTTP 404: 404 Client Error: Not Found for url: https://www.belgiancompetition.be/en/news"
+    },
+    {
+      "authority_code": "HR",
+      "error": "HTTPSConnectionPool(host='www.aztn.hr', port=443): Max retries exceeded with url: /en/news/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.aztn.hr', port=443) at 0x7fb9b373d8b0>, 'Connection to www.aztn.hr timed out. (connect timeout=20)'))"
     },
     {
       "authority_code": "CY",
@@ -1398,8 +1042,16 @@
       "error": "HTTP 404: 404 Client Error: Not Found for url: https://www.acm.nl/en/publications/news"
     },
     {
+      "authority_code": "PL",
+      "error": "no items found with selector 'article, .news-item, .article' and no feed discovered"
+    },
+    {
       "authority_code": "RO",
       "error": "HTTPConnectionPool(host='www.consiliulconcurentei.ro', port=80): Max retries exceeded with url: /en/press-releases.html (Caused by NewConnectionError(\"HTTPConnection(host='www.consiliulconcurentei.ro', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+    },
+    {
+      "authority_code": "SK",
+      "error": "HTTPSConnectionPool(host='www.antimon.gov.sk', port=443): Max retries exceeded with url: /news/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.antimon.gov.sk', port=443) at 0x7fb9b33017f0>, 'Connection to www.antimon.gov.sk timed out. (connect timeout=20)'))"
     },
     {
       "authority_code": "SI",
@@ -1411,7 +1063,7 @@
     },
     {
       "authority_code": "BRGL",
-      "error": "HTTP 403: 403 Client Error: Forbidden for url: https://www.bruegel.org/rss.xml"
+      "error": "HTTP 415: 415 Client Error: Unsupported Media Type for url: https://www.bruegel.org/rss.xml"
     },
     {
       "authority_code": "CEPR",
